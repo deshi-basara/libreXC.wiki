@@ -25,6 +25,6 @@ Kurz zusammengefasst müssen folgende Befehle ausgeführt werden:
 Beim cmake-Befehl muss der Port entsprechend an das Betriebssystem und das verwendete Board angepasst werden. Der Port eines angeschlossenen Arduinos kann in der Arduino IDE über *Tools* &rarr; *Serieller Port* ausgelesen werden. 
 Über ``cmake -G"[Generator]"`` kann der Generator gewählt werden. Mit ``cmake -G`` wird eine Liste der verfügbaren Generatoren angezeigt.
 
-Wenn ``cmake`` einmal ausgeführt wurde, reicht fortan ``make`` (auch bei Änderungen an dem CMakeLists.txt's).
+Wenn ``cmake`` einmal ausgeführt wurde, reicht fortan ``make`` (auch bei Änderungen an den CMakeLists.txt's).
 
 Das ``build``-Verzeichnis ist über einen Eintrag in der ``.gitignore``-Datei geschützt. Bitte nur in dieses Verzeichnis hinein kompilieren.
