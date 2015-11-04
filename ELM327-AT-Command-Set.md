@@ -43,10 +43,10 @@ OBD Commands
 * **SP ??** - set protocol ??: Ah = Auto,h;  h = h;  00 = Auto  (h = hex number)
 * **SR hh** - set receive address to hh
 * **SS** - set standard search order (j1978)
-* **ST hh* - set timeout to hh x 4 sec
-* **TA hh* - set tester address to hh
-* **TP Ah* - try protocol h with auto search
-* **TP h* - tryp protocol h
+* **ST hh** - set timeout to hh x 4 sec
+* **TA hh** - set tester address to hh
+* **TP Ah** - try protocol h with auto search
+* **TP h** - tryp protocol h
 
 
 
