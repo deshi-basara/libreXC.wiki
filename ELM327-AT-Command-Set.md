@@ -17,6 +17,8 @@ General Commands
 * **M#** - memory 0 = off, 1 = on
 * **RD** - read the stored dara
 * **SD hh** - store data byte hh
+* **WS** - warm start
+* **Z** - reset all
 
 OBD Commands
 
@@ -35,6 +37,18 @@ OBD Commands
 * **PC** - protocol close
 * **R#** - responses 0 = off, 1 = on
 * **RA hh** - set the receive address to hh
+* **S#** - print spaces 0 = off, 1 = on
+* **SH xx yy zz** - set header
+* **SH yzz** - set header
+* **SP ??** - set protocol ??: Ah = Auto,h;  h = h;  00 = Auto  (h = hex number)
+* **SR hh** - set receive address to hh
+* **SS** - set standard search order (j1978)
+* **ST hh* - set timeout to hh x 4 sec
+* **TA hh* - set tester address to hh
+* **TP Ah* - try protocol h with auto search
+* **TP h* - tryp protocol h
+
+
 
 
 Voltage
