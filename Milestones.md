@@ -3,10 +3,15 @@ November 15
 KW45 02.11 - 08.11
 
 KW46 09.11 - 15.11
+ * 1. Präsentation
 
 KW47 16.11 - 22.11
+ * Hardware ist da
+ * min. ein Gerät ist einsatzfähig / prototypisch zusammengebaut
+ * ELM327 Commands sind im Arduino implementiert
 
 KW48 23.11 - 29.11
+ * 
 
 Dezember 15
 
@@ -18,7 +23,8 @@ KW50 07.12 - 13.12
 KW51 14.12 - 20.12
 
 KW52 21.12 - 27.12
-
+ * Voll funktionsfähige Architektur, inkl. Zusammenspiel von Arduino und Linuino
+d.h.: REST-Schnittstelle kann angesprochen werden und Daten kommen zurück; Daten werden geloggt
 
 Januar 16
 
