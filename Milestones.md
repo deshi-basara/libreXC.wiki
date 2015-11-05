@@ -20,6 +20,8 @@ KW49 30.11 - 06.12
  * REST-API-Spec freeze
 
 KW50 07.12 - 13.12
+ * ELM327 kann beliebige PIDs und Fault-Codes auslesen
+ * ELM327 ist getestet
 
 KW51 14.12 - 20.12
 
