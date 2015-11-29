@@ -1,6 +1,6 @@
 https://www.sparkfun.com/datasheets/Widgets/ELM327_AT_Commands.pdf
 
-All commands except OBD data commands need to be preceded by 'AT'.
+All commands except OBD data commands need to be preceded by '**AT**'.
 
 ###  General Commands
 
