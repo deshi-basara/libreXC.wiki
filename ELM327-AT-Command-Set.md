@@ -71,3 +71,30 @@ All commands except OBD data commands need to be preceded by '**AT**'.
 ### OBD Data Commands
 
 * **01 hh** - Read PID 0xhh 
+
+
+***
+
+
+### Response
+
+Anfrage: 
+
+    0105
+
+Antwort: 
+
+    0105
+    41 05 00
+    
+    >
+
+Allgemein:
+
+    eeee  
+    mm id aa bb cc dd
+
+eeee = Echo  
+mm = Mode (41 current data, 42 freeze frame, 43 trouble codes,…)
+id = PID  
+aa,bb,cc,dd,usw. = Data Byte
