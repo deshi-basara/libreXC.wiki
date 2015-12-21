@@ -8,11 +8,11 @@ Befehle werden mit `<CR>` abgeschlossen
 
 **read_all()** - Werte aller verfügbaren PIDs lesen
 
-**read_pid(_myPID_)** - Wert der PID _myPID_ lesen
+**read_pid( _myPID_ )** - Wert der PID _myPID_ lesen. myPID: hex int
 
 **available_logs()** - Liste aller vorhandenen Log-Files zeigen
 
-**read_log(_myLog_)** - Alle Werte aus dem Log mit dem Index _myLog_ ausgeben
+**read_log( _myLog_ )** - Alle Werte aus dem Log mit dem Index _myLog_ ausgeben. myLog: dec int
 
 ## Fehlerspeicher
 
