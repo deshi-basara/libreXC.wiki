@@ -1,6 +1,6 @@
 **Von Linuino zu Arduino:**
 
-|START(0x11)|CMD|VALUE|CHECK|END(0x22)|
+`|START(0x11)|CMD|VALUE|CHECK|END(0x22)|`
 
 
 ***
