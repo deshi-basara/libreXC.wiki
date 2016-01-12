@@ -1,3 +1,14 @@
+Syncbyte
+Cmdbyte
+Valuebyte
+Checkbyte
+Endbyte
+
+
+
+***
+Alte Version:
+
 Zur Kommunikation zwischen Linuino und Arduino wird die Arduino Bridge-Library verwendet.
 
 Bsp.: `Bridge.put("reset",0); `
