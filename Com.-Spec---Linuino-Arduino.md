@@ -1,9 +1,6 @@
-Syncbyte
-Cmdbyte
-Valuebyte
-Checkbyte
-Endbyte
+**Von Linuino zu Arduino:**
 
+|START(0x11)|CMD|VALUE|CHECK|END(0x22)|
 
 
 ***
