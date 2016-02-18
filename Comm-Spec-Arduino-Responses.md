@@ -29,10 +29,12 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Fehlerfall
 
-```{
+```
+{
   "cmd" : "read_pid:23",
   "status" : "ERROR" 
-}```
+}
+```
 
 ## DTC responses
 
@@ -40,20 +42,24 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
 ### Erfolgsfall - keine DTCs
 
-```{
+```
+{
   "cmd" : "read_dtc",
   "status" : "NO_DTCs",
- }```
+ }
+```
 
 ### Erfolgsfall - DTCs vorhanden
 
-```{
+```
+{
   "cmd" : "read_dtc",
   "status" : "DTCs_PRESENT",
   "data" : {
       dtcs : [ "P0101" , "P0245", "P0133" ]
    }
- }```
+ }
+```
 
 ### Fehlerfall
 
@@ -65,7 +71,8 @@ Diese Responses erfolgen auf das Command `read_car`.
 
 ### Erfolgsfall
 
-```{
+```
+{
   "cmd" : "read_car",  
   "status" : "OK",  
   "data" : {  
@@ -73,7 +80,8 @@ Diese Responses erfolgen auf das Command `read_car`.
       ecu : "Bosch Motronic 7.5",  
       voltage : 12.8  
    }
- }```
+ }
+```
 
 ### Fehlerfall
 
