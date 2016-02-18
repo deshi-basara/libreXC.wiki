@@ -1,6 +1,8 @@
 Der Arduino gibt JSON-Objekte an den Linuino zurück.
 
-## Responses, die PIDs zurückgeben
+## PID responses
+
+Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`. 
 
 ### Erfolgsfall
 
@@ -30,7 +32,9 @@ Der Arduino gibt JSON-Objekte an den Linuino zurück.
   "status" : "ERROR" 
 }`
 
-## Responses, die DTCs zurückgeben
+## DTC responses
+
+Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
 ### Erfolgsfall - keine DTCs
 
@@ -53,7 +57,9 @@ Der Arduino gibt JSON-Objekte an den Linuino zurück.
 
 siehe Fehlerfall bei PID
 
-## Responses, die Fahrzeuginformationen (Mode 9) zurückgeben
+## Fahrzeuginformations-Responses (Mode 9)
+
+Diese Responses erfolgen auf das Command `read_car`. 
 
 ### Erfolgsfall
 
