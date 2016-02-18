@@ -1,5 +1,9 @@
 Der Arduino gibt JSON-Objekte an den Linuino zurück.
 
+## Responses, die PIDs zurückgeben
+
+### Erfolgsfall
+
 `{
   "cmd" : "read_pid:23",
   "status" : "OK",
@@ -17,4 +21,11 @@ Der Arduino gibt JSON-Objekte an den Linuino zurück.
        "desc": ...
      }
   } 
+}`
+
+### Fehlerfall
+
+`{
+  "cmd" : "read_pid:23",
+  "status" : "ERROR" 
 }`
