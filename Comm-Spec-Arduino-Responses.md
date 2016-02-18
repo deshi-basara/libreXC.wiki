@@ -6,7 +6,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Erfolgsfall
 
-```
+```javascript
 {
   "cmd" : "read_pid:23",
   "status" : "OK",
@@ -29,7 +29,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Fehlerfall
 
-```
+```javascript
 {
   "cmd" : "read_pid:23",
   "status" : "ERROR" 
@@ -40,7 +40,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Erfolgsfall
 
-```
+```javascript
 {
   "cmd" : "available_pids",
   "status" : "OK",
@@ -58,7 +58,7 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
 ### Erfolgsfall - keine DTCs
 
-```
+```javascript
 {
   "cmd" : "read_dtc",
   "status" : "NO_DTCs",
@@ -67,7 +67,7 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
 ### Erfolgsfall - DTCs vorhanden
 
-```
+```javascript
 {
   "cmd" : "read_dtc",
   "status" : "DTCs_PRESENT",
@@ -86,7 +86,7 @@ Diese Responses erfolgen auf das Command `read_car`.
 
 ### Erfolgsfall
 
-```
+```javascript
 {
   "cmd" : "read_car",  
   "status" : "OK",  
