@@ -1,6 +1,6 @@
 Der Arduino gibt JSON-Objekte an den Linuino zurück.
 
-## PID responses
+## PID responses (Mode 1)
 
 Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`. 
 
@@ -10,7 +10,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 {
   "cmd" : "read_pid:23",
   "status" : "OK",
-  "data": {
+  "data": [
      {
        "pid": 23,
        "value": "1234.23",
@@ -23,7 +23,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
        "unit": ...,
        "desc": ...
      }
-  } 
+  ]
 }
 ```
 
@@ -36,7 +36,23 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 }
 ```
 
-## DTC responses
+## Available DTC list
+
+### Erfolgsfall
+
+```
+{
+  "cmd" : "available_pids",
+  "status" : "OK",
+  "data" : [ 0, 5, 8, 17, 21, 32, 37 ] 
+}
+```
+
+### Fehlerfall 
+
+siehe Fehlerfall bei PID
+
+## DTC responses (Mode 4)
 
 Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
@@ -55,8 +71,7 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
 {
   "cmd" : "read_dtc",
   "status" : "DTCs_PRESENT",
-  "data" : {
-      dtcs : [ "P0101" , "P0245", "P0133" ]
+  "data" : [ "P0101" , "P0245", "P0133" ]
    }
  }
 ```
@@ -76,9 +91,9 @@ Diese Responses erfolgen auf das Command `read_car`.
   "cmd" : "read_car",  
   "status" : "OK",  
   "data" : {  
-      vin : "WAUZZZ8PX0123456",  
-      ecu : "Bosch Motronic 7.5",  
-      voltage : 12.8  
+      "vin" : "WAUZZZ8PX0123456",  
+      "ecu" : "Bosch Motronic 7.5",  
+      "voltage" : 12.8  
    }
  }
 ```
