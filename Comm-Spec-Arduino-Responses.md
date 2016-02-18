@@ -27,6 +27,13 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 }
 ```
 
+* `data` enthält ein oder mehr unbenannte Objekte, die jeweils eine PID repräsentieren. 
+
+* `pid` enthält die ID als Integer
+* `value` enthält den Wert als String
+* `unit` enthält die Maßeinheit als String. Bei Werten ohne Einheit ist der String leer. Bei Werten mit mehreren Einheiten sind diese kommasepariert (`"kPa, V"`). Ist einer von mehreren Werten einheitenlos, wird die einheit durch `n/a` ausgedrückt.
+* `desc` enthält die Beschreibung der PID
+
 ### Fehlerfall
 
 ```javascript
@@ -47,6 +54,8 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
   "data" : [ 0, 5, 8, 17, 21, 32, 37 ] 
 }
 ```
+
+`data` enthält ein Integer-Array, welches die Zahlenwerte der unterstützten PIDs enthält.
 
 ### Fehlerfall 
 
@@ -76,13 +85,15 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
  }
 ```
 
+`data` enthält ein Array aus Strings, welche die DTCs enthalten.
+
 ### Fehlerfall
 
 siehe Fehlerfall bei PID
 
 ## Fahrzeuginformations-Responses (Mode 9)
 
-Diese Responses erfolgen auf das Command `read_car`. 
+Diese Responses erfolgen auf das Command `read_car()`. 
 
 ### Erfolgsfall
 
@@ -97,6 +108,10 @@ Diese Responses erfolgen auf das Command `read_car`.
    }
  }
 ```
+
+* **vin** - Vehicle Identification Number (dt. Fahrgestellnummer)
+* **ecu** - Beschreibung der ECU (dt. Motorsteuereinheit) mit Hersteller- und Modellangabe 
+* **voltage** - Gemessene Bordspannung (Dieser "Sensorwert" wird nicht über eine PID ausgegeben, weil man ihn direkt an der OBD-Buchse lesen kann)
 
 ### Fehlerfall
 
