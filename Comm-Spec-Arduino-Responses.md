@@ -63,6 +63,15 @@ Diese Responses erfolgen auf das Command `read_car`.
 
 ### Erfolgsfall
 
+```{
+  "cmd" : "read_car",  
+  "status" : "OK",  
+  "data" : {  
+      vin : "WAUZZZ8PX0123456",  
+      ecu : "Bosch Motronic 7.5",  
+      voltage : 12.8  
+   }
+ }```
 
 ### Fehlerfall
 
