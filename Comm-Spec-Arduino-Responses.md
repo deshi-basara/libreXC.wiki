@@ -28,7 +28,6 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 ```
 
 * `data` enthält ein oder mehr unbenannte Objekte, die jeweils eine PID repräsentieren. 
-
 * `pid` enthält die ID als Integer
 * `value` enthält den Wert als String
 * `unit` enthält die Maßeinheit als String. Bei Werten ohne Einheit ist der String leer. Bei Werten mit mehreren Einheiten sind diese kommasepariert (`"kPa, V"`). Ist einer von mehreren Werten einheitenlos, wird die einheit durch `n/a` ausgedrückt.
@@ -111,7 +110,7 @@ Diese Responses erfolgen auf das Command `read_car()`.
 
 * **vin** - Vehicle Identification Number (dt. Fahrgestellnummer)
 * **ecu** - Beschreibung der ECU (dt. Motorsteuereinheit) mit Hersteller- und Modellangabe 
-* **voltage** - Gemessene Bordspannung (Dieser "Sensorwert" wird nicht über eine PID ausgegeben, weil man ihn direkt an der OBD-Buchse lesen kann)
+* **voltage** - Gemessene Bordspannung. Dieser "Sensorwert" wird nicht über eine PID ausgegeben, weil man ihn direkt an der OBD-Buchse lesen kann.
 
 ### Fehlerfall
 
