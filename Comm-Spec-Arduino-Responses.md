@@ -6,7 +6,8 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Erfolgsfall
 
-```{
+```
+{
   "cmd" : "read_pid:23",
   "status" : "OK",
   "data": {
@@ -23,7 +24,8 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
        "desc": ...
      }
   } 
-}```
+}
+```
 
 ### Fehlerfall
 
