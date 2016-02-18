@@ -6,7 +6,7 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
 
 ### Erfolgsfall
 
-`{
+```{
   "cmd" : "read_pid:23",
   "status" : "OK",
   "data": {
@@ -23,14 +23,14 @@ Diese Responses erfolgen bei den Commands `read_pid(n)` und `read_all()`.
        "desc": ...
      }
   } 
-}`
+}```
 
 ### Fehlerfall
 
-`{
+```{
   "cmd" : "read_pid:23",
   "status" : "ERROR" 
-}`
+}```
 
 ## DTC responses
 
@@ -38,20 +38,20 @@ Diese Responses erfolgen auf das Kommando `read_dtc()`.
 
 ### Erfolgsfall - keine DTCs
 
-`{
+```{
   "cmd" : "read_dtc",
   "status" : "NO_DTCs",
- }`
+ }```
 
 ### Erfolgsfall - DTCs vorhanden
 
-`{
+```{
   "cmd" : "read_dtc",
   "status" : "DTCs_PRESENT",
   "data" : {
       dtcs : [ "P0101" , "P0245", "P0133" ]
    }
- }`
+ }```
 
 ### Fehlerfall
 
