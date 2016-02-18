@@ -29,3 +29,35 @@ Der Arduino gibt JSON-Objekte an den Linuino zurück.
   "cmd" : "read_pid:23",
   "status" : "ERROR" 
 }`
+
+## Responses, die DTCs zurückgeben
+
+### Erfolgsfall - keine DTCs
+
+`{
+  "cmd" : "read_dtc",
+  "status" : "NO_DTCs",
+ }`
+
+### Erfolgsfall - DTCs vorhanden
+
+`{
+  "cmd" : "read_dtc",
+  "status" : "DTCs_PRESENT",
+  "data" : {
+      dtcs : [ "P0101" , "P0245", "P0133" ]
+   }
+ }`
+
+### Fehlerfall
+
+siehe Fehlerfall bei PID
+
+## Responses, die Fahrzeuginformationen (Mode 9) zurückgeben
+
+### Erfolgsfall
+
+
+### Fehlerfall
+
+siehe Fehlerfall bei PID
