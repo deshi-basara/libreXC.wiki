@@ -14,9 +14,9 @@ CMD
 
 5: read_car  
 
-6: read_dct  
+6: read_dtc  
 
-7: delete_dct
+7: delete_dtc
 
 
 ***
