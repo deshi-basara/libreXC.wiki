@@ -1,5 +1,5 @@
 **Arduino**  
-[CMake](Arduino-CMake.md)
+[CMake](Arduino-CMake)
 
 **Comm Spec Linuino/Arduino**  
 [Arduino Commands](Comm-Spec-Arduino-Commands)  
