@@ -7,18 +7,18 @@
 #### Wiki
 
 Information on compiling the Arduino-Part with CMake:  
-— [Arduino CMake](Arduino-CMake.md)
+— [Arduino CMake](Arduino-CMake)
 
 Specification for communication between Linuino and Arduino:  
-— [Comm Spec Arduino Commands](Comm-Spec-Arduino-Commands.md)  
-— [Comm Spec Arduino Responses](Comm-Spec-Arduino-Responses.md)
+— [Comm Spec Arduino Commands](Comm-Spec-Arduino-Commands)  
+— [Comm Spec Arduino Responses](Comm-Spec-Arduino-Responses)
 
 Specification for the communication with the Linuino:  
-— [Comm Spec Linuino Client](Comm-Spec-Linuino-Client.md)
+— [Comm Spec Linuino Client](Comm-Spec-Linuino-Client)
 
 List of AT commands and description of responses in the communication with ELM327 chip via UART:  
-— [ELM327 AT Command Set](ELM327-AT-Command-Set.md)  
-— [ELM327 Responses](ELM327-Responses.md)
+— [ELM327 AT Command Set](ELM327-AT-Command-Set)  
+— [ELM327 Responses](ELM327-Responses)
 
 ***
 
