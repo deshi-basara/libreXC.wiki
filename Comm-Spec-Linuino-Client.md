@@ -1,4 +1,4 @@
-Befehle werden mit `<CR>` abgeschlossen
+Die Kommunikation erfolgt via Websocket. Befehle werden mit `<CR>` abgeschlossen.
 
 ## Datenausgabe
 
